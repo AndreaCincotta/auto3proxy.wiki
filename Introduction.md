@@ -1,7 +1,7 @@
 ## Prerequisites and preliminary operations
 
 <h4>Dongles DHCP configuration</h4>
-auto3proxy requires that each dongle has a **unique CIDR with a /24 mask**, the CIDR is then loaded into the configuration XML and it is used by the service to identify the dongle and use it for a proxy on a specific port (more details in the following section).
+auto3proxy requires that **each dongle has a unique CIDR with a /24 mask**, the CIDR is then loaded into the configuration XML and it is used by the service to identify the dongle and use it for a proxy on a specific port (more details in the following section).
 
 Below an example of a E3372h-320 dongle with a CIDR equal to 192.168.10.0/24 set up.
 
