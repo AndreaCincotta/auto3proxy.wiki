@@ -1,4 +1,4 @@
-## Prerequisites
+## Prerequisites and preliminary operations
 
 <h4>Dongles DHCP configuration</h4>
 auto3proxy requires that each dongle has a **unique CIDR with a /24 mask**, the CIDR is then loaded into the configuration XML and it is used by the service to identify the dongle and use it for a proxy on a specific port (more details in the following section).
@@ -23,7 +23,7 @@ rm uninstall
 systemctl reboot
 ```
 
-<h4>Other software</h4>
+<h4>Package update and DNS</h4>
 Make sure to update your system before proceeding with the installation by running:
 
 ```bash
