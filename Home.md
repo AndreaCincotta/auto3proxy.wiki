@@ -30,5 +30,6 @@ Make sure to update your system before proceeding with the installation by runni
 sudo apt-get update
 sudo apt-get upgrade
 ```
+It is advisable to reboot after the update.
 
 In order to take advantage of your proxy it is also necessary to have a proper DNS or dynamic DNS set up, this is not included with auto3proxy.
