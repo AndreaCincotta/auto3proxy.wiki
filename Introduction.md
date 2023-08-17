@@ -9,6 +9,7 @@ Below an example of a E3372h-320 dongle with a CIDR equal to 192.168.10.0/24 set
 ![image](https://github.com/AndreaCincotta/auto3proxy/assets/48367624/44cc4b3b-867e-47a2-9a21-484db161300f)
 
 <h4>Proxidize uninstall</h4>
+
 If you have installed Proxidize, then proceed with its uninstall by running:
 
 ```bash
@@ -25,6 +26,7 @@ systemctl reboot
 ```
 
 <h4>Package update and DNS</h4>
+
 Make sure to update your system before proceeding with the installation by running:
 
 ```bash
