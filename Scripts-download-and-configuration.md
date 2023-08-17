@@ -7,4 +7,12 @@ The scripts called by the auto3proxy service need to be stored inside the folder
 cd /usr/local/bin
 sudo mkdir auto3proxy
 cd auto3proxy
+sudo curl -fsSL https://raw.githubusercontent.com/AndreaCincotta/auto3proxy/main/src/SAMPLE_gateway_conf.xml > SAMPLE_gateway_conf.xml
+sudo curl -fsSL https://raw.githubusercontent.com/AndreaCincotta/auto3proxy/main/src/base_cfg.cfg > base_cfg.cfg
+sudo curl -fsSL https://raw.githubusercontent.com/AndreaCincotta/auto3proxy/main/src/end3proxy.sh > end3proxy.sh
+sudo curl -fsSL https://raw.githubusercontent.com/AndreaCincotta/auto3proxy/main/src/start3proxy.sh > start3proxy.sh
+sudo curl -fsSL https://raw.githubusercontent.com/AndreaCincotta/auto3proxy/main/src/stop3proxy.sh > stop3proxy.sh
+sudo chmod u+x end3proxy.sh
+sudo chmod u+x start3proxy.sh
+sudo chmod u+x stop3proxy.sh
 ```
