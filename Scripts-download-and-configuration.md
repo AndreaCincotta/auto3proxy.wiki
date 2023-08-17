@@ -16,3 +16,11 @@ sudo chmod u+x end3proxy.sh
 sudo chmod u+x start3proxy.sh
 sudo chmod u+x stop3proxy.sh
 ```
+
+Now you must set up the configuration XML, the service actually needs a file named `gateway_conf.xml`, so let's make a copy of the reference sample file and rename it:
+
+```bash
+sudo cp SAMPLE_gateway_conf.xml gateway_conf.xml
+```
+
+The sample file..
